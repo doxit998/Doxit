@@ -76,14 +76,14 @@ export default function Header() {
            <nav className="flex items-center justify-start md:justify-center gap-4 text-sm font-medium h-10 overflow-x-auto">
               <Sheet>
                 <SheetTrigger asChild>
-                  <Button variant="ghost" size="sm" className="text-white flex items-center gap-1">
+                  <Button variant="ghost" size="sm" className="text-white flex items-center gap-1 md:hidden">
                     <Menu className="h-5 w-5"/>
                     All
                   </Button>
                 </SheetTrigger>
                 <SheetContent side="left">
                     <SheetHeader>
-                        <SheetTitle className="sr-only">Categories</SheetTitle>
+                        <SheetTitle>Categories</SheetTitle>
                     </SheetHeader>
                    <nav className="flex flex-col gap-4 mt-8">
                       {categories.map((cat) => (
