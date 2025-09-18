@@ -100,7 +100,9 @@ export default function CartPage() {
                   </div>
                 </CardContent>
                 <CardFooter>
-                  <Button className="w-full" size="lg">Proceed to Checkout</Button>
+                  <Link href="https://www.instagram.com/doxit_carder?utm_source=ig_web_button_share_sheet&igsh=ZzExMDd0aHZlZ3o0" target="_blank" className="w-full">
+                    <Button className="w-full" size="lg">Proceed to Checkout</Button>
+                  </Link>
                 </CardFooter>
               </Card>
             </div>
