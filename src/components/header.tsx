@@ -6,7 +6,7 @@ import { Button } from "./ui/button";
 import { Input } from "./ui/input";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "./ui/sheet";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import type { FormEvent } from "react";
 
 const categories = [
@@ -27,6 +27,17 @@ export default function Header() {
       router.push(`/search?q=${encodeURIComponent(searchQuery.trim())}`);
     }
   };
+  
+  const handleSearchOnChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const query = e.target.value;
+    setSearchQuery(query);
+    if (query.trim()) {
+      router.push(`/search?q=${encodeURIComponent(query.trim())}`, { scroll: false });
+    } else {
+      router.push(`/`, { scroll: false });
+    }
+  }
+
 
   return (
     <header className="sticky top-0 z-50 w-full bg-background/95 backdrop-blur-sm">
@@ -53,7 +64,7 @@ export default function Header() {
                 placeholder="Search doxitcarder..."
                 className="h-12 w-full rounded-full bg-card pl-10 pr-20 focus:ring-primary"
                 value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
+                onChange={handleSearchOnChange}
               />
               <div className="absolute right-2 top-1/2 -translate-y-1/2 flex items-center gap-2">
                  <button type="submit" className="p-2 -m-2">
