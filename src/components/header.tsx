@@ -1,6 +1,6 @@
 'use client';
 
-import { Gem, Menu, Search, ShoppingCart, Camera, Mic } from "lucide-react";
+import { Menu, Search, ShoppingCart, Camera, Mic } from "lucide-react";
 import Link from "next/link";
 import { Button } from "./ui/button";
 import { Input } from "./ui/input";
@@ -9,6 +9,7 @@ import { useRouter } from "next/navigation";
 import { useState, useEffect } from "react";
 import type { FormEvent } from "react";
 import { useCart } from "@/hooks/use-cart";
+import Image from "next/image";
 
 const categories = [
   { href: "/category/prepaid", label: "Prepaid Cards" },
@@ -52,11 +53,11 @@ export default function Header() {
         <div className="container mx-auto flex h-16 items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
           {/* Logo */}
           <Link href="/" className="flex flex-shrink-0 items-center gap-2 md:hidden">
-            <Gem className="h-8 w-8 text-primary" />
+            <Image src="/logo.jpg" alt="doxitcarder logo" width={32} height={32} className="h-8 w-8 rounded-full" />
           </Link>
 
           <Link href="/" className="hidden flex-shrink-0 items-center gap-2 md:flex">
-            <Gem className="h-8 w-8 text-primary" />
+            <Image src="/logo.jpg" alt="doxitcarder logo" width={32} height={32} className="h-8 w-8 rounded-full" />
             <span className="hidden text-3xl font-bold tracking-tighter text-white md:block">
               doxitcarder
             </span>
