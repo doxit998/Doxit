@@ -73,7 +73,7 @@ export default function Home() {
                   <span className="sr-only">Instagram</span>
                 </Button>
               </Link>
-              <Link href="https://t.me/your_telegram_channel" target="_blank">
+              <Link href="https://t.me/doxitcarder" target="_blank">
                 <Button variant="ghost" size="icon">
                   <TelegramIcon className="h-7 w-7 text-primary" />
                   <span className="sr-only">Telegram</span>
