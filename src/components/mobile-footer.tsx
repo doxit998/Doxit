@@ -1,6 +1,15 @@
 import Link from 'next/link';
-import { Home, User, ShoppingCart, Menu, LayoutGrid } from 'lucide-react';
+import { Home, User, ShoppingCart, Menu as MenuIcon, LayoutGrid } from 'lucide-react';
 import { Button } from './ui/button';
+import { Sheet, SheetContent, SheetTrigger } from './ui/sheet';
+
+const categories = [
+  { href: "/category/prepaid", label: "Prepaid Cards" },
+  { href: "/category/smartphones", label: "Smartphones" },
+  { href: "/category/uc", label: "PUBG UC" },
+  { href: "/category/amazon", label: "Amazon Orders" },
+  { href: "/category/game-currency", label: "Game Currency" },
+];
 
 export default function MobileFooter() {
   return (
@@ -29,10 +38,24 @@ export default function MobileFooter() {
           <span className="text-xs">Cart</span>
            <span className="absolute top-1 right-2 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-xs font-bold text-white">0</span>
         </Button>
-        <Button variant="ghost" className="flex flex-col h-full justify-center items-center text-white">
-          <Menu className="h-6 w-6" />
-          <span className="text-xs">Menu</span>
-        </Button>
+        <Sheet>
+            <SheetTrigger asChild>
+                <Button variant="ghost" className="flex flex-col h-full justify-center items-center text-white">
+                    <MenuIcon className="h-6 w-6" />
+                    <span className="text-xs">Menu</span>
+                </Button>
+            </SheetTrigger>
+            <SheetContent side="left">
+                <nav className="flex flex-col gap-4 mt-8">
+                    <h2 className="text-2xl font-bold text-white mb-4">Categories</h2>
+                    {categories.map((cat) => (
+                    <Link key={cat.href} href={cat.href} className="text-white whitespace-nowrap hover:text-primary transition-colors text-lg">
+                        {cat.label}
+                    </Link>
+                    ))}
+                </nav>
+            </SheetContent>
+        </Sheet>
       </nav>
     </footer>
   );

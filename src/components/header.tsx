@@ -1,7 +1,8 @@
-import { Gem, MapPin, Menu, Search, ShoppingCart, User, Camera, Mic } from "lucide-react";
+import { Gem, Menu, Search, ShoppingCart, Camera, Mic } from "lucide-react";
 import Link from "next/link";
 import { Button } from "./ui/button";
 import { Input } from "./ui/input";
+import { Sheet, SheetContent, SheetTrigger } from "./ui/sheet";
 
 const categories = [
   { href: "/category/prepaid", label: "Prepaid Cards" },
@@ -73,15 +74,30 @@ export default function Header() {
       <div className="border-b border-border/50 bg-background/80">
          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
            <nav className="flex items-center justify-start md:justify-center gap-4 text-sm font-medium h-10 overflow-x-auto">
-              <Button variant="ghost" size="sm" className="text-white flex items-center gap-1">
-                <Menu className="h-5 w-5"/>
-                All
-              </Button>
-              {categories.map((cat) => (
-                <Link key={cat.href} href={cat.href} className="text-white whitespace-nowrap hover:text-primary transition-colors">
-                    {cat.label}
-                </Link>
-              ))}
+              <Sheet>
+                <SheetTrigger asChild>
+                  <Button variant="ghost" size="sm" className="text-white flex items-center gap-1">
+                    <Menu className="h-5 w-5"/>
+                    All
+                  </Button>
+                </SheetTrigger>
+                <SheetContent side="left">
+                   <nav className="flex flex-col gap-4 mt-8">
+                      {categories.map((cat) => (
+                        <Link key={cat.href} href={cat.href} className="text-white whitespace-nowrap hover:text-primary transition-colors text-lg">
+                            {cat.label}
+                        </Link>
+                      ))}
+                    </nav>
+                </SheetContent>
+              </Sheet>
+              <div className="hidden md:flex items-center gap-4">
+                {categories.map((cat) => (
+                  <Link key={cat.href} href={cat.href} className="text-white whitespace-nowrap hover:text-primary transition-colors">
+                      {cat.label}
+                  </Link>
+                ))}
+              </div>
             </nav>
          </div>
       </div>
