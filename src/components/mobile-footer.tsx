@@ -27,12 +27,6 @@ export default function MobileFooter() {
             <span className="text-xs">Offers</span>
           </Button>
         </Link>
-        <Link href="/offers" passHref>
-          <Button variant="ghost" className="flex flex-col h-full justify-center items-center text-white">
-            <User className="h-6 w-6" />
-            <span className="text-xs">Account</span>
-          </Button>
-        </Link>
         <Button variant="ghost" className="flex flex-col h-full justify-center items-center text-white relative">
           <ShoppingCart className="h-6 w-6" />
           <span className="text-xs">Cart</span>

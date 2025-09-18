@@ -78,14 +78,6 @@ export default function Header() {
 
           {/* User Navigation (Desktop) */}
           <nav className="hidden md:flex items-center gap-2 sm:gap-4">
-            <Link href="/offers" passHref>
-              <Button variant="ghost" className="text-white">
-                <div className="text-left">
-                  <p className="text-xs">Hello, sign in</p>
-                  <p className="font-bold">Account & Lists</p>
-                </div>
-              </Button>
-            </Link>
              <Link href="/offers" passHref>
               <Button variant="ghost" className="text-white">
                 <div className="text-left">
