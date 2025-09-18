@@ -3,7 +3,7 @@ import Header from "@/components/header";
 import { deals as dealData, Deal } from "@/lib/data";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { ShoppingBag } from "lucide-react";
+import { ShoppingBag, Instagram, Mail, Phone } from "lucide-react";
 
 export default function Home() {
   return (
@@ -27,7 +27,7 @@ export default function Home() {
           </div>
         </section>
 
-        <div id="deals">
+        <div id="deals" className="mb-16">
           <h1 className="text-3xl font-bold tracking-tighter text-white sm:text-4xl mb-8">
             Trending
           </h1>
@@ -37,6 +37,38 @@ export default function Home() {
             ))}
           </div>
         </div>
+        
+        <footer className="w-full py-12 bg-card/50 rounded-lg">
+          <div className="container mx-auto text-center">
+            <h2 className="text-3xl font-bold tracking-tighter text-white">Contact Us</h2>
+            <p className="mt-2 text-muted-foreground">
+              Have questions? We're here to help.
+            </p>
+            <div className="mt-6 flex justify-center gap-6">
+              <Link href="https://www.instagram.com/doxit_carder?utm_source=ig_web_button_share_sheet&igsh=ZzExMDd0aHZlZ3o0" target="_blank">
+                <Button variant="ghost" size="icon">
+                  <Instagram className="h-7 w-7 text-primary" />
+                  <span className="sr-only">Instagram</span>
+                </Button>
+              </Link>
+              <Link href="mailto:support@doxitcarder.com">
+                 <Button variant="ghost" size="icon">
+                  <Mail className="h-7 w-7 text-primary" />
+                  <span className="sr-only">Email</span>
+                </Button>
+              </Link>
+              <Link href="tel:+910000000000">
+                <Button variant="ghost" size="icon">
+                  <Phone className="h-7 w-7 text-primary" />
+                  <span className="sr-only">Phone</span>
+                </Button>
+              </Link>
+            </div>
+            <p className="mt-8 text-sm text-muted-foreground">
+              © {new Date().getFullYear()} doxitcarder. All rights reserved.
+            </p>
+          </div>
+        </footer>
       </main>
     </div>
   );
