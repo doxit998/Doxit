@@ -81,7 +81,7 @@ export const deals: Deal[] = [
     description: "128GB, Obsidian",
     price: 3500,
     originalPrice: 60000,
-    imageUrl: "https://picsum.photos/seed/android2/400/300",
+    imageUrl: "/Google Pixel 7 Pro.jpeg",
     imageHint: "google pixel",
   },
   {
