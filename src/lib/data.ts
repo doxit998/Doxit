@@ -47,7 +47,7 @@ export const deals: Deal[] = [
     id: "phone-6",
     category: "smartphones",
     title: "iPhone 12",
-    description: "64GB, White, Used",
+    description: "64GB, White",
     price: 4200,
     originalPrice: 60000,
     imageUrl: "https://picsum.photos/seed/iphone3/400/300",
