@@ -72,7 +72,7 @@ export default function Header() {
       </div>
       <div className="border-b border-border/50 bg-background/80">
          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-           <nav className="flex items-center justify-center gap-4 text-sm font-medium h-10 overflow-x-auto">
+           <nav className="flex items-center justify-start md:justify-center gap-4 text-sm font-medium h-10 overflow-x-auto">
               <Button variant="ghost" size="sm" className="text-white flex items-center gap-1">
                 <Menu className="h-5 w-5"/>
                 All
