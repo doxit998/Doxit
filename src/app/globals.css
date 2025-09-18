@@ -4,34 +4,25 @@
 
 @layer base {
   :root {
-    --background: 283 11% 10%; /* Raisin Black */
-    --foreground: 270 67% 99%; /* Ghost White */
-
-    --card: 283 11% 12%; /* Slightly lighter Raisin Black */
-    --card-foreground: 270 67% 99%;
-
-    --popover: 283 11% 10%;
-    --popover-foreground: 270 67% 99%;
-
-    --primary: 2 91% 44%; /* Fire Engine Red */
-    --primary-foreground: 270 67% 99%;
-
-    --secondary: 356 68% 24%; /* Rosewood */
-    --secondary-foreground: 270 67% 99%;
-
-    --muted: 356 68% 34%;
-    --muted-foreground: 9 51% 84%; /* Tea Rose Red */
-
-    --accent: 2 91% 44%; /* Fire Engine Red */
-    --accent-foreground: 270 67% 99%;
-
-    --destructive: 0 62.8% 30.6%;
+    --background: 0 0% 8%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 12%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 8%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 72% 51%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 0 0% 15%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 63% 31%;
     --destructive-foreground: 0 0% 98%;
-
-    --border: 356 68% 24%;
-    --input: 356 68% 24%;
-    --ring: 2 91% 54%;
-
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 0 72% 51%;
     --radius: 0.5rem;
     
     --chart-1: 220 70% 50%;
