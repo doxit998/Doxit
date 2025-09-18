@@ -1,6 +1,6 @@
 'use client';
 
-import { Menu, Search, ShoppingCart, Camera, Mic } from "lucide-react";
+import { Menu, Search, ShoppingCart } from "lucide-react";
 import Link from "next/link";
 import { Button } from "./ui/button";
 import { Input } from "./ui/input";
@@ -78,8 +78,6 @@ export default function Header() {
                  <button type="submit" className="p-2 -m-2">
                    <Search className="h-5 w-5 text-muted-foreground" />
                  </button>
-                 <Camera className="h-5 w-5 text-muted-foreground" />
-                 <Mic className="h-5 w-5 text-muted-foreground" />
               </div>
             </form>
           </div>
