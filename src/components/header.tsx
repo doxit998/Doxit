@@ -1,8 +1,13 @@
+'use client';
+
 import { Gem, Menu, Search, ShoppingCart, Camera, Mic } from "lucide-react";
 import Link from "next/link";
 import { Button } from "./ui/button";
 import { Input } from "./ui/input";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "./ui/sheet";
+import { useRouter } from "next/navigation";
+import { useState } from "react";
+import type { FormEvent } from "react";
 
 const categories = [
   { href: "/category/prepaid", label: "Prepaid Cards" },
@@ -13,6 +18,16 @@ const categories = [
 ];
 
 export default function Header() {
+  const router = useRouter();
+  const [searchQuery, setSearchQuery] = useState("");
+
+  const handleSearch = (e: FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    if (searchQuery.trim()) {
+      router.push(`/search?q=${encodeURIComponent(searchQuery.trim())}`);
+    }
+  };
+
   return (
     <header className="sticky top-0 z-50 w-full bg-background/95 backdrop-blur-sm">
       <div className="border-b border-border/50">
@@ -31,18 +46,23 @@ export default function Header() {
 
           {/* Search Bar */}
           <div className="flex-1 max-w-3xl mx-auto">
-            <div className="relative">
+            <form onSubmit={handleSearch} className="relative">
               <Search className="absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-muted-foreground" />
               <Input
                 type="search"
                 placeholder="Search doxitcarder..."
                 className="h-12 w-full rounded-full bg-card pl-10 pr-20 focus:ring-primary"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
               />
               <div className="absolute right-2 top-1/2 -translate-y-1/2 flex items-center gap-2">
+                 <button type="submit" className="p-2 -m-2">
+                   <Search className="h-5 w-5 text-muted-foreground" />
+                 </button>
                  <Camera className="h-5 w-5 text-muted-foreground" />
                  <Mic className="h-5 w-5 text-muted-foreground" />
               </div>
-            </div>
+            </form>
           </div>
 
           {/* User Navigation (Desktop) */}
