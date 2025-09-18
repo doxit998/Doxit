@@ -4,33 +4,33 @@
 
 @layer base {
   :root {
-    --background: 0 0% 0%; /* Black */
-    --foreground: 0 0% 100%; /* White */
-    
-    --card: 240 5% 10%; /* Dark Gray */
-    --card-foreground: 0 0% 98%;
+    --background: 283 11% 10%; /* Raisin Black */
+    --foreground: 270 67% 99%; /* Ghost White */
 
-    --popover: 240 5% 10%;
-    --popover-foreground: 0 0% 98%;
+    --card: 283 11% 12%; /* Slightly lighter Raisin Black */
+    --card-foreground: 270 67% 99%;
 
-    --primary: 0 100% 27%; /* #8B0000 - Deep Red */
-    --primary-foreground: 0 0% 98%;
+    --popover: 283 11% 10%;
+    --popover-foreground: 270 67% 99%;
 
-    --secondary: 0 100% 20%; /* #660000 - Darker Red */
-    --secondary-foreground: 0 0% 98%;
+    --primary: 2 91% 44%; /* Fire Engine Red */
+    --primary-foreground: 270 67% 99%;
 
-    --muted: 240 4% 18%;
-    --muted-foreground: 0 0% 63.9%;
+    --secondary: 356 68% 24%; /* Rosewood */
+    --secondary-foreground: 270 67% 99%;
 
-    --accent: 0 100% 27%; /* Using primary for accent */
-    --accent-foreground: 0 0% 98%;
+    --muted: 356 68% 34%;
+    --muted-foreground: 9 51% 84%; /* Tea Rose Red */
+
+    --accent: 2 91% 44%; /* Fire Engine Red */
+    --accent-foreground: 270 67% 99%;
 
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 240 4% 18%;
-    --input: 240 4% 18%;
-    --ring: 0 100% 32%;
+    --border: 356 68% 24%;
+    --input: 356 68% 24%;
+    --ring: 2 91% 54%;
 
     --radius: 0.5rem;
     
