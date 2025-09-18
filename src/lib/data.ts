@@ -1,3 +1,4 @@
+
 export type Deal = {
   id: string;
   category: string;
@@ -50,7 +51,7 @@ export const deals: Deal[] = [
     description: "128GB, Blue",
     price: 4500,
     originalPrice: 70000,
-    imageUrl: "https://picsum.photos/seed/iphone2/400/300",
+    imageUrl: "/iPhone 13.jpg",
     imageHint: "iphone smartphone",
   },
   {
