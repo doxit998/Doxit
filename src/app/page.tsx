@@ -4,6 +4,28 @@ import { deals as dealData, Deal } from "@/lib/data";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { ShoppingBag, Instagram, Mail, Phone } from "lucide-react";
+import { FaTelegramPlane } from 'react-icons/fa';
+
+
+function TelegramIcon(props: React.SVGProps<SVGSVGElement>) {
+    return (
+        <svg
+            {...props}
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+        >
+            <path d="m22 2-7 20-4-9-9-4Z" />
+            <path d="M22 2 11 13" />
+        </svg>
+    )
+}
 
 export default function Home() {
   return (
@@ -51,16 +73,10 @@ export default function Home() {
                   <span className="sr-only">Instagram</span>
                 </Button>
               </Link>
-              <Link href="mailto:support@doxitcarder.com">
-                 <Button variant="ghost" size="icon">
-                  <Mail className="h-7 w-7 text-primary" />
-                  <span className="sr-only">Email</span>
-                </Button>
-              </Link>
-              <Link href="tel:+910000000000">
+              <Link href="https://t.me/your_telegram_channel" target="_blank">
                 <Button variant="ghost" size="icon">
-                  <Phone className="h-7 w-7 text-primary" />
-                  <span className="sr-only">Phone</span>
+                  <TelegramIcon className="h-7 w-7 text-primary" />
+                  <span className="sr-only">Telegram</span>
                 </Button>
               </Link>
             </div>
