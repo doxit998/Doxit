@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Toaster } from "@/components/ui/toaster";
 import { cn } from "@/lib/utils";
 import "./globals.css";
+import MobileFooter from "@/components/mobile-footer";
 
 export const metadata: Metadata = {
   title: "BargainHub",
@@ -29,7 +30,10 @@ export default function RootLayout({
         />
       </head>
       <body className={cn("font-body bg-background text-foreground antialiased")}>
-        {children}
+        <div className="flex flex-col min-h-screen">
+          <main className="flex-grow">{children}</main>
+          <MobileFooter />
+        </div>
         <Toaster />
       </body>
     </html>
