@@ -1,6 +1,8 @@
 import DealCard from "@/components/deal-card";
 import Header from "@/components/header";
 import { deals as dealData, Deal } from "@/lib/data";
+import { Card, CardContent } from "@/components/ui/card";
+import { Smartphone, DollarSign } from "lucide-react";
 
 const categoryNames: { [key: string]: string } = {
     "prepaid": "Prepaid Cards",
@@ -23,6 +25,30 @@ export default function CategoryPage({ params }: { params: { categoryName: strin
             <h1 className="text-4xl font-bold tracking-tighter text-white sm:text-5xl">{pageTitle}</h1>
             <p className="mt-4 text-lg text-muted-foreground">Browse deals in the {pageTitle} category.</p>
         </div>
+
+        {categoryName === 'smartphones' && (
+            <div className="grid md:grid-cols-2 gap-6 mb-12">
+                <Card className="bg-card/50 border-primary">
+                    <CardContent className="p-6 flex items-center gap-4">
+                        <Smartphone className="h-10 w-10 text-primary" />
+                        <div>
+                            <h3 className="text-xl font-bold">iPhone Prices</h3>
+                            <p className="text-muted-foreground">All models available between ₹4,000 and ₹5,000.</p>
+                        </div>
+                    </CardContent>
+                </Card>
+                <Card className="bg-card/50 border-primary">
+                    <CardContent className="p-6 flex items-center gap-4">
+                        <Smartphone className="h-10 w-10 text-primary" />
+                        <div>
+                            <h3 className="text-xl font-bold">Android Prices</h3>
+                            <p className="text-muted-foreground">All models available between ₹3,000 and ₹4,000.</p>
+                        </div>
+                    </CardContent>
+                </Card>
+            </div>
+        )}
+
         {deals.length > 0 ? (
           <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
             {deals.map((deal) => (
