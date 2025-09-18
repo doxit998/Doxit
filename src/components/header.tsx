@@ -2,7 +2,7 @@ import { Gem, Menu, Search, ShoppingCart, Camera, Mic } from "lucide-react";
 import Link from "next/link";
 import { Button } from "./ui/button";
 import { Input } from "./ui/input";
-import { Sheet, SheetContent, SheetTrigger } from "./ui/sheet";
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "./ui/sheet";
 
 const categories = [
   { href: "/category/prepaid", label: "Prepaid Cards" },
@@ -82,6 +82,9 @@ export default function Header() {
                   </Button>
                 </SheetTrigger>
                 <SheetContent side="left">
+                    <SheetHeader>
+                        <SheetTitle className="sr-only">Categories</SheetTitle>
+                    </SheetHeader>
                    <nav className="flex flex-col gap-4 mt-8">
                       {categories.map((cat) => (
                         <Link key={cat.href} href={cat.href} className="text-white whitespace-nowrap hover:text-primary transition-colors text-lg">

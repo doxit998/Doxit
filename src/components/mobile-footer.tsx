@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { Home, User, ShoppingCart, Menu as MenuIcon, LayoutGrid } from 'lucide-react';
 import { Button } from './ui/button';
-import { Sheet, SheetContent, SheetTrigger } from './ui/sheet';
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from './ui/sheet';
 
 const categories = [
   { href: "/category/prepaid", label: "Prepaid Cards" },
@@ -46,8 +46,10 @@ export default function MobileFooter() {
                 </Button>
             </SheetTrigger>
             <SheetContent side="left">
+                <SheetHeader>
+                  <SheetTitle className="text-2xl font-bold text-white mb-4">Categories</SheetTitle>
+                </SheetHeader>
                 <nav className="flex flex-col gap-4 mt-8">
-                    <h2 className="text-2xl font-bold text-white mb-4">Categories</h2>
                     {categories.map((cat) => (
                     <Link key={cat.href} href={cat.href} className="text-white whitespace-nowrap hover:text-primary transition-colors text-lg">
                         {cat.label}
