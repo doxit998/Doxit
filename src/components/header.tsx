@@ -47,7 +47,7 @@ export default function Header() {
 
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-background/95 backdrop-blur-sm">
+    <header className="sticky top-0 z-50 w-full bg-background/80 backdrop-blur-sm rounded-b-lg">
       <div className="border-b border-border/50">
         <div className="container mx-auto flex h-16 items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
           {/* Logo */}
@@ -102,7 +102,7 @@ export default function Header() {
           </nav>
         </div>
       </div>
-      <div className="border-b border-border/50 bg-background/80">
+      <div className="border-b border-border/50 bg-transparent">
          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
            <nav className="flex items-center justify-start md:justify-center gap-4 text-sm font-medium h-10 overflow-x-auto">
               <Sheet>
