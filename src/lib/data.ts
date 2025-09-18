@@ -44,6 +44,16 @@ export const deals: Deal[] = [
     imageHint: "iphone smartphone",
   },
   {
+    id: "phone-6",
+    category: "smartphones",
+    title: "iPhone 12",
+    description: "64GB, White, Used",
+    price: 4200,
+    originalPrice: 60000,
+    imageUrl: "https://picsum.photos/seed/iphone3/400/300",
+    imageHint: "iphone smartphone",
+  },
+  {
     id: "phone-2",
     category: "smartphones",
     title: "Samsung Galaxy S23 Ultra",
