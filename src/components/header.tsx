@@ -84,7 +84,7 @@ export default function Header() {
               </Button>
             </Link>
             <Button variant="ghost" size="icon" className="text-white relative">
-              <ShoppingCart className="h-8 w-8" />
+              <ShoppingCart className="h-6 w-6" />
               <span className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-primary text-xs font-bold text-white">0</span>
               <span className="sr-only">Cart</span>
             </Button>

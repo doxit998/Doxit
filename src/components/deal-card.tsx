@@ -46,10 +46,7 @@ export default function DealCard({ deal }: DealCardProps) {
             ₹{deal.price.toLocaleString()}
           </p>
         </div>
-        <Button size="sm" className="md:hidden">
-          <ShoppingCart className="h-4 w-4" />
-        </Button>
-        <Button variant="default" className="hidden md:flex">
+        <Button variant="default">
           <ShoppingCart className="mr-2 h-4 w-4" />
           Buy
         </Button>
