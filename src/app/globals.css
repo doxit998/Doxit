@@ -47,6 +47,6 @@
   }
   body {
     @apply bg-background text-foreground;
-    background-image: linear-gradient(to bottom, hsl(var(--destructive)), hsl(var(--background)));
+    background-image: linear-gradient(to right, hsl(var(--destructive)), hsl(var(--background)));
   }
 }
