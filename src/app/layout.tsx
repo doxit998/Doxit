@@ -5,7 +5,7 @@ import "./globals.css";
 import MobileFooter from "@/components/mobile-footer";
 
 export const metadata: Metadata = {
-  title: "BargainHub",
+  title: "doxitcarder",
   description:
     "Your one-stop hub for the best deals on digital goods and electronics.",
 };

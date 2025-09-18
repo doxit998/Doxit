@@ -25,7 +25,7 @@ export default function Header() {
           <Link href="/" className="hidden flex-shrink-0 items-center gap-2 md:flex">
             <Gem className="h-8 w-8 text-primary" />
             <span className="hidden text-3xl font-bold tracking-tighter text-white md:block">
-              BargainHub
+              doxitcarder
             </span>
           </Link>
 
@@ -35,7 +35,7 @@ export default function Header() {
               <Search className="absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-muted-foreground" />
               <Input
                 type="search"
-                placeholder="Search BargainHub..."
+                placeholder="Search doxitcarder..."
                 className="h-12 w-full rounded-full bg-card pl-10 pr-20 focus:ring-primary"
               />
               <div className="absolute right-2 top-1/2 -translate-y-1/2 flex items-center gap-2">
