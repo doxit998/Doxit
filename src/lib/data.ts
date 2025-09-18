@@ -154,16 +154,4 @@ export const deals: Deal[] = [
     imageUrl: "https://picsum.photos/seed/amazon4/400/300",
     imageHint: "delivery package",
   },
-
-  // In-Game Currency
-  {
-    id: "game-1",
-    category: "game-currency",
-    title: "Valorant Points",
-    description: "1150 VP",
-    price: 790,
-    originalPrice: 890,
-    imageUrl: "https://picsum.photos/seed/valorant1/400/300",
-    imageHint: "game currency",
-  },
 ];
