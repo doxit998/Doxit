@@ -18,7 +18,17 @@ export const deals: Deal[] = [
     description: "₹32,000 Balance",
     price: 1500,
     originalPrice: 32000,
-    imageUrl: "https://picsum.photos/seed/prepaid1/400/300",
+    imageUrl: "/Cheapest Card.jpg",
+    imageHint: "gift card",
+  },
+  {
+    id: "prepaid-2",
+    category: "prepaid",
+    title: "Best Value",
+    description: "Get ₹40,000 Balance",
+    price: 2000,
+    originalPrice: 40000,
+    imageUrl: "/Cheapest Card.jpg",
     imageHint: "gift card",
   },
 
@@ -30,7 +40,7 @@ export const deals: Deal[] = [
     description: "256GB, Space Black",
     price: 4800,
     originalPrice: 90000,
-    imageUrl: "https://picsum.photos/seed/iphone1/400/300",
+    imageUrl: "/iPhone 14 Pro.jpg",
     imageHint: "iphone smartphone",
   },
   {
@@ -50,7 +60,7 @@ export const deals: Deal[] = [
     description: "64GB, White",
     price: 4200,
     originalPrice: 60000,
-    imageUrl: "https://picsum.photos/seed/iphone3/400/300",
+    imageUrl: "/iPhone 12.jpg",
     imageHint: "iphone smartphone",
   },
   {
@@ -60,7 +70,7 @@ export const deals: Deal[] = [
     description: "512GB, Phantom Black",
     price: 3800,
     originalPrice: 105000,
-    imageUrl: "https://picsum.photos/seed/android1/400/300",
+    imageUrl: "/Samsung Galaxy S25 Ultra.jpg",
     imageHint: "android smartphone",
   },
   {
@@ -80,7 +90,7 @@ export const deals: Deal[] = [
     description: "256GB, Titan Black",
     price: 3200,
     originalPrice: 55000,
-    imageUrl: "https://picsum.photos/seed/android3/400/300",
+    imageUrl: "/OnePlus 11.jpeg",
     imageHint: "oneplus phone",
   },
 
@@ -91,7 +101,7 @@ export const deals: Deal[] = [
     title: "73,000 UC Pack",
     description: "PUBG Mobile Unknown Cash",
     price: 2200,
-    imageUrl: "https://picsum.photos/seed/pubg1/400/300",
+    imageUrl: "/73,000 UC Pack.webp",
     imageHint: "gaming currency",
   },
   {
@@ -100,7 +110,7 @@ export const deals: Deal[] = [
     title: "100,000 UC Pack",
     description: "PUBG Mobile Unknown Cash",
     price: 2600,
-    imageUrl: "https://picsum.photos/seed/pubg2/400/300",
+    imageUrl: "/100,000 UC Pack.webp",
     imageHint: "gaming currency",
   },
   {
@@ -109,7 +119,7 @@ export const deals: Deal[] = [
     title: "150,000 UC Pack",
     description: "PUBG Mobile Unknown Cash",
     price: 3500,
-    imageUrl: "https://picsum.photos/seed/pubg3/400/300",
+    imageUrl: "/150,000 UC Pack.webp",
     imageHint: "gaming currency",
   },
 
@@ -121,7 +131,7 @@ export const deals: Deal[] = [
     description: "Order Value: ₹30,000",
     price: 1000,
     originalPrice: 30000,
-    imageUrl: "https://picsum.photos/seed/amazon1/400/300",
+    imageUrl: "/Amazon Order.png",
     imageHint: "shopping box",
   },
   {
@@ -131,7 +141,7 @@ export const deals: Deal[] = [
     description: "Order Value: ₹1,00,000",
     price: 5000,
     originalPrice: 100000,
-    imageUrl: "https://picsum.photos/seed/amazon2/400/300",
+    imageUrl: "/Amazon Order.png",
     imageHint: "delivery package",
   },
   {
@@ -141,7 +151,7 @@ export const deals: Deal[] = [
     description: "Order Value: ₹5,00,000",
     price: 10000,
     originalPrice: 500000,
-    imageUrl: "https://picsum.photos/seed/amazon3/400/300",
+    imageUrl: "/Amazon Order.png",
     imageHint: "shopping box",
   },
   {
@@ -151,7 +161,7 @@ export const deals: Deal[] = [
     description: "Order Value: ₹10,00,000",
     price: 20000,
     originalPrice: 1000000,
-    imageUrl: "https://picsum.photos/seed/amazon4/400/300",
+    imageUrl: "/Amazon Order.png",
     imageHint: "delivery package",
   },
 ];
