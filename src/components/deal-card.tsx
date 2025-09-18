@@ -1,3 +1,5 @@
+'use client';
+
 import Image from "next/image";
 import type { Deal } from "@/lib/data";
 import { Button } from "@/components/ui/button";
@@ -8,12 +10,25 @@ import {
   CardHeader,
 } from "@/components/ui/card";
 import { ShoppingCart } from "lucide-react";
+import { useCart } from "@/hooks/use-cart";
+import { useToast } from "@/hooks/use-toast";
 
 type DealCardProps = {
   deal: Deal;
 };
 
 export default function DealCard({ deal }: DealCardProps) {
+  const { addItem } = useCart();
+  const { toast } = useToast();
+
+  const handleAddToCart = () => {
+    addItem(deal);
+    toast({
+      title: "Added to cart!",
+      description: `${deal.title} has been added to your cart.`,
+    });
+  };
+
   return (
     <Card className="flex flex-col overflow-hidden border-border bg-card shadow-lg transition-all duration-300 ease-in-out hover:scale-105 hover:shadow-foreground/20">
       <CardHeader className="p-0">
@@ -46,7 +61,7 @@ export default function DealCard({ deal }: DealCardProps) {
             ₹{deal.price.toLocaleString()}
           </p>
         </div>
-        <Button variant="default">
+        <Button variant="default" onClick={handleAddToCart}>
           <ShoppingCart className="mr-2 h-4 w-4" />
           Buy
         </Button>

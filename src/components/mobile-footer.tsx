@@ -1,7 +1,10 @@
+'use client';
 import Link from 'next/link';
 import { Home, User, ShoppingCart, Menu as MenuIcon, LayoutGrid } from 'lucide-react';
 import { Button } from './ui/button';
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from './ui/sheet';
+import { useCart } from '@/hooks/use-cart';
+import { useState, useEffect } from 'react';
 
 const categories = [
   { href: "/category/prepaid", label: "Prepaid Cards" },
@@ -12,6 +15,13 @@ const categories = [
 ];
 
 export default function MobileFooter() {
+  const { items } = useCart();
+  const [isClient, setIsClient] = useState(false);
+
+  useEffect(() => {
+    setIsClient(true);
+  }, []);
+
   return (
     <footer className="fixed bottom-0 left-0 right-0 z-50 border-t border-border bg-background/95 backdrop-blur-sm md:hidden">
       <nav className="flex h-16 items-center justify-around">
@@ -30,7 +40,11 @@ export default function MobileFooter() {
         <Button variant="ghost" className="flex flex-col h-full justify-center items-center text-white relative">
           <ShoppingCart className="h-6 w-6" />
           <span className="text-xs">Cart</span>
-           <span className="absolute top-1 right-2 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-xs font-bold text-white">0</span>
+           {isClient && items.length > 0 && (
+            <span className="absolute top-1 right-2 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-xs font-bold text-white">
+              {items.length}
+            </span>
+          )}
         </Button>
         <Sheet>
             <SheetTrigger asChild>

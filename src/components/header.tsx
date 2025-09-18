@@ -8,6 +8,7 @@ import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "./ui
 import { useRouter } from "next/navigation";
 import { useState, useEffect } from "react";
 import type { FormEvent } from "react";
+import { useCart } from "@/hooks/use-cart";
 
 const categories = [
   { href: "/category/prepaid", label: "Prepaid Cards" },
@@ -20,6 +21,12 @@ const categories = [
 export default function Header() {
   const router = useRouter();
   const [searchQuery, setSearchQuery] = useState("");
+  const { items } = useCart();
+  const [isClient, setIsClient] = useState(false);
+
+  useEffect(() => {
+    setIsClient(true);
+  }, []);
 
   const handleSearch = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -85,7 +92,11 @@ export default function Header() {
             </Link>
             <Button variant="ghost" size="icon" className="text-white relative">
               <ShoppingCart className="h-6 w-6" />
-              <span className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-primary text-xs font-bold text-white">0</span>
+              {isClient && items.length > 0 && (
+                <span className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-primary text-xs font-bold text-white">
+                  {items.length}
+                </span>
+              )}
               <span className="sr-only">Cart</span>
             </Button>
           </nav>
