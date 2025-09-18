@@ -80,10 +80,7 @@ export default function Header() {
           <nav className="hidden md:flex items-center gap-2 sm:gap-4">
              <Link href="/offers" passHref>
               <Button variant="ghost" className="text-white">
-                <div className="text-left">
-                  <p className="text-xs">Returns</p>
-                  <p className="font-bold">& Orders</p>
-                </div>
+                Offers
               </Button>
             </Link>
             <Button variant="ghost" size="icon" className="text-white relative">
