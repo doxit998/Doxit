@@ -37,15 +37,17 @@ export default function MobileFooter() {
             <span className="text-xs">Offers</span>
           </Button>
         </Link>
-        <Button variant="ghost" className="flex flex-col h-full justify-center items-center text-white relative">
-          <ShoppingCart className="h-6 w-6" />
-          <span className="text-xs">Cart</span>
-           {isClient && items.length > 0 && (
-            <span className="absolute top-1 right-2 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-xs font-bold text-white">
-              {items.length}
-            </span>
-          )}
-        </Button>
+        <Link href="/cart" passHref>
+          <Button variant="ghost" className="flex flex-col h-full justify-center items-center text-white relative">
+            <ShoppingCart className="h-6 w-6" />
+            <span className="text-xs">Cart</span>
+            {isClient && items.length > 0 && (
+              <span className="absolute top-1 right-2 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-xs font-bold text-white">
+                {items.length}
+              </span>
+            )}
+          </Button>
+        </Link>
         <Sheet>
             <SheetTrigger asChild>
                 <Button variant="ghost" className="flex flex-col h-full justify-center items-center text-white">

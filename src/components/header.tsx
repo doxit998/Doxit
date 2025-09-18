@@ -47,7 +47,7 @@ export default function Header() {
 
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-background/60 backdrop-blur-lg rounded-b-lg">
+    <header className="sticky top-0 z-50 w-full bg-background/80 backdrop-blur-lg rounded-b-lg">
       <div className="border-b border-border/50">
         <div className="container mx-auto flex h-16 items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
           {/* Logo */}
@@ -90,15 +90,17 @@ export default function Header() {
                 Offers
               </Button>
             </Link>
-            <Button variant="ghost" size="icon" className="text-white relative">
-              <ShoppingCart className="h-6 w-6" />
-              {isClient && items.length > 0 && (
-                <span className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-primary text-xs font-bold text-white">
-                  {items.length}
-                </span>
-              )}
-              <span className="sr-only">Cart</span>
-            </Button>
+            <Link href="/cart" passHref>
+              <Button variant="ghost" size="icon" className="text-white relative">
+                <ShoppingCart className="h-6 w-6" />
+                {isClient && items.length > 0 && (
+                  <span className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-primary text-xs font-bold text-white">
+                    {items.length}
+                  </span>
+                )}
+                <span className="sr-only">Cart</span>
+              </Button>
+            </Link>
           </nav>
         </div>
       </div>
