@@ -32,8 +32,8 @@ export default function CategoryPage({ params }: { params: { categoryName: strin
                     <CardContent className="p-6 flex items-center gap-4">
                         <Smartphone className="h-10 w-10 text-primary" />
                         <div>
-                            <h3 className="text-xl font-bold">iPhone Prices</h3>
-                            <p className="text-muted-foreground">All models available between ₹4,000 and ₹5,000.</p>
+                            <h3 className="text-xl font-bold">Trending iPhones</h3>
+                            <p className="text-muted-foreground">The hottest iPhone deals right now.</p>
                         </div>
                     </CardContent>
                 </Card>
@@ -41,8 +41,8 @@ export default function CategoryPage({ params }: { params: { categoryName: strin
                     <CardContent className="p-6 flex items-center gap-4">
                         <Smartphone className="h-10 w-10 text-primary" />
                         <div>
-                            <h3 className="text-xl font-bold">Android Prices</h3>
-                            <p className="text-muted-foreground">All models available between ₹3,000 and ₹4,000.</p>
+                            <h3 className="text-xl font-bold">Trending Androids</h3>
+                            <p className="text-muted-foreground">Top-selling Androids at great prices.</p>
                         </div>
                     </CardContent>
                 </Card>
@@ -50,10 +50,15 @@ export default function CategoryPage({ params }: { params: { categoryName: strin
         )}
 
         {deals.length > 0 ? (
-          <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
-            {deals.map((deal) => (
-              <DealCard key={deal.id} deal={deal} />
-            ))}
+          <div>
+            <h1 className="text-3xl font-bold tracking-tighter text-white sm:text-4xl mb-8">
+              Trending
+            </h1>
+            <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+              {deals.map((deal) => (
+                <DealCard key={deal.id} deal={deal} />
+              ))}
+            </div>
           </div>
         ) : (
           <p className="text-center text-muted-foreground">No deals found in this category.</p>

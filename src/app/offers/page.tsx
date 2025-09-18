@@ -18,6 +18,9 @@ export default function OffersPage() {
             <h2 className="text-4xl font-bold tracking-tighter text-white sm:text-5xl">Special Offers</h2>
             <p className="mt-4 text-lg text-muted-foreground">Hand-picked deals just for you.</p>
         </div>
+        <h1 className="text-3xl font-bold tracking-tighter text-white sm:text-4xl mb-8">
+          Trending
+        </h1>
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {specialOffers.map((deal) => (
             <DealCard key={deal.id} deal={deal} />

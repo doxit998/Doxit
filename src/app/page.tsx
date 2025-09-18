@@ -28,9 +28,9 @@ export default function Home() {
         </section>
 
         <div id="deals">
-          <h2 className="text-3xl font-bold tracking-tighter text-white sm:text-4xl mb-8">
-            Today's Deals
-          </h2>
+          <h1 className="text-3xl font-bold tracking-tighter text-white sm:text-4xl mb-8">
+            Trending
+          </h1>
           <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
             {dealData.map((deal) => (
               <DealCard key={deal.id} deal={deal} />

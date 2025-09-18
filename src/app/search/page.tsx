@@ -18,10 +18,15 @@ function SearchResults({ query }: { query: string }) {
         </p>
       </div>
       {filteredDeals.length > 0 && (
-        <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
-          {filteredDeals.map((deal) => (
-            <DealCard key={deal.id} deal={deal} />
-          ))}
+        <div>
+          <h1 className="text-3xl font-bold tracking-tighter text-white sm:text-4xl mb-8">
+            Trending
+          </h1>
+          <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+            {filteredDeals.map((deal) => (
+              <DealCard key={deal.id} deal={deal} />
+            ))}
+          </div>
         </div>
       )}
     </>
