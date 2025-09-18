@@ -56,7 +56,7 @@ export const deals: Deal[] = [
   {
     id: "phone-2",
     category: "smartphones",
-    title: "Samsung Galaxy S23 Ultra",
+    title: "Samsung Galaxy S25 Ultra",
     description: "512GB, Phantom Black",
     price: 3800,
     originalPrice: 105000,
