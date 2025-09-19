@@ -5,7 +5,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Smartphone, DollarSign, Gift, Box, Gamepad2, ShoppingCart } from "lucide-react";
 
 const categoryNames: { [key: string]: string } = {
-    "prepaid": "Prepaid Cards",
+    "credit-cards": "Credit cards",
     "smartphones": "Smartphones",
     "uc": "PUBG UC",
     "amazon": "Amazon Orders",
@@ -49,7 +49,7 @@ export default function CategoryPage({ params }: { params: { categoryName: strin
             </div>
         )}
 
-        {categoryName === 'prepaid' && (
+        {categoryName === 'credit-cards' && (
             <div className="grid md:grid-cols-2 gap-6 mb-12">
                 <Card className="bg-card/50 border-primary">
                     <CardContent className="p-6 flex items-center gap-4">

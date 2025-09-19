@@ -11,10 +11,10 @@ export type Deal = {
 };
 
 export const deals: Deal[] = [
-  // Prepaid Cards
+  // credit-cards Cards
   {
-    id: "prepaid-1",
-    category: "prepaid",
+    id: "credit-card-1",
+    category: "credit-cards",
     title: "Cheapest Card",
     description: "₹32,000 Balance",
     price: 1500,
@@ -23,8 +23,8 @@ export const deals: Deal[] = [
     imageHint: "gift card",
   },
   {
-    id: "prepaid-2",
-    category: "prepaid",
+    id: "credit-card-2",
+    category: "credit-cards",
     title: "Best Value",
     description: "Get ₹40,000 Balance",
     price: 2000,

@@ -7,7 +7,7 @@ import { useCart } from '@/hooks/use-cart';
 import { useState, useEffect } from 'react';
 
 const categories = [
-  { href: "/category/prepaid", label: "Prepaid Cards" },
+  { href: "/category/credit-cards", label: "Credit cards" },
   { href: "/category/smartphones", label: "Smartphones" },
   { href: "/category/uc", label: "PUBG UC" },
   { href: "/category/amazon", label: "Amazon Orders" },

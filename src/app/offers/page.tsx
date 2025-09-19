@@ -3,7 +3,7 @@ import Header from "@/components/header";
 import { deals as dealData, Deal } from "@/lib/data";
 
 const specialOffers: Deal[] = dealData.filter(deal => 
-    deal.id === 'prepaid-1' || 
+    deal.id === 'credit-card-1' || 
     deal.id === 'phone-1' ||
     deal.id === 'amazon-3' ||
     deal.id === 'uc-3'
