@@ -41,7 +41,7 @@ export const deals: Deal[] = [
     description: "any specification",
     price: 5800,
     originalPrice: 200000,
-    imageUrl: "/iPhone 17 Pro Max.jpg",
+    imageUrl: "/iPhone 17 Pro Max.webp",
     imageHint: "iphone smartphone",
   },
     {
@@ -51,7 +51,7 @@ export const deals: Deal[] = [
     description: "any specification",
     price: 5600,
     originalPrice: 190000,
-    imageUrl: "/iPhone 17 Pro.jpg",
+    imageUrl: "/iPhone 17 Pro.webp",
     imageHint: "iphone smartphone",
   },
   {
@@ -61,7 +61,7 @@ export const deals: Deal[] = [
     description: "any specification",
     price: 5400,
     originalPrice: 180000,
-    imageUrl: "/iPhone 16 Pro Max.jpg",
+    imageUrl: "/iPhone 16 Pro Max.avif",
     imageHint: "iphone smartphone",
   },
   {
@@ -71,7 +71,7 @@ export const deals: Deal[] = [
     description: "any specification",
     price: 5200,
     originalPrice: 170000,
-    imageUrl: "/iPhone 16 Pro.jpg",
+    imageUrl: "/iPhone 16 Pro.webp",
     imageHint: "iphone smartphone",
   },
   {
@@ -81,7 +81,7 @@ export const deals: Deal[] = [
     description: "any specification",
     price: 5000,
     originalPrice: 160000,
-    imageUrl: "/iPhone 15 Pro Max.jpg",
+    imageUrl: "/iPhone 15 Pro Max.webp",
     imageHint: "iphone smartphone",
   },
   {
@@ -91,7 +91,7 @@ export const deals: Deal[] = [
     description: "any specification",
     price: 4900,
     originalPrice: 150000,
-    imageUrl: "/iPhone 15 Pro.jpg",
+    imageUrl: "/iPhone 15 Pro.webp",
     imageHint: "iphone smartphone",
   },
   {
@@ -101,7 +101,7 @@ export const deals: Deal[] = [
     description: "any specification",
     price: 4800,
     originalPrice: 140000,
-    imageUrl: "/iPhone 14 Pro Max.jpg",
+    imageUrl: "/iPhone 14 Pro Max.webp",
     imageHint: "iphone smartphone",
   },
   {
@@ -131,7 +131,7 @@ export const deals: Deal[] = [
     description: "any specification",
     price: 4600,
     originalPrice: 120000,
-    imageUrl: "/iPhone 13 Pro.jpg",
+    imageUrl: "/iPhone 13 Pro.avif",
     imageHint: "iphone smartphone",
   },
   {
@@ -191,7 +191,7 @@ export const deals: Deal[] = [
     description: "any specification",
     price: 3300,
     originalPrice: 55000,
-    imageUrl: "/Google Pixel 9.jpeg",
+    imageUrl: "/Google Pixel 9.webp",
     imageHint: "google pixel",
   },
   {
@@ -211,7 +211,7 @@ export const deals: Deal[] = [
     description: "any specification",
     price: 3000,
     originalPrice: 50000,
-    imageUrl: "/OnePlus 12.jpeg",
+    imageUrl: "/OnePlus 12.jpg",
     imageHint: "oneplus phone",
   },
 
