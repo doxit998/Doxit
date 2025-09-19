@@ -38,7 +38,7 @@ export const deals: Deal[] = [
     id: "phone-7",
     category: "smartphones",
     title: "iPhone 17 Pro Max",
-    description: "1TB, Midnight",
+    description: "any specification",
     price: 4800,
     originalPrice: 180000,
     imageUrl: "/iPhone 17 Pro Max.jpg",
