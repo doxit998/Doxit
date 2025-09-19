@@ -35,6 +35,16 @@ export const deals: Deal[] = [
 
   // Smartphones
   {
+    id: "phone-7",
+    category: "smartphones",
+    title: "iPhone 17 Pro Max",
+    description: "1TB, Midnight",
+    price: 4800,
+    originalPrice: 180000,
+    imageUrl: "/iPhone 17 Pro Max.jpg",
+    imageHint: "iphone smartphone",
+  },
+  {
     id: "phone-1",
     category: "smartphones",
     title: "iPhone 14 Pro",
