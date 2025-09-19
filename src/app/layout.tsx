@@ -6,7 +6,7 @@ import MobileFooter from "@/components/mobile-footer";
 import { CartProvider } from "@/hooks/use-cart";
 
 export const metadata: Metadata = {
-  title: "doxitcarder",
+  title: "The Best and Oldest in the Community | Orders/Cards",
   description:
     "Your one-stop hub for the best deals on digital goods and electronics.",
 };
