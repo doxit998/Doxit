@@ -9,7 +9,7 @@ import { useState, useEffect } from 'react';
 const categories = [
   { href: "/category/credit-cards", label: "Credit cards" },
   { href: "/category/smartphones", label: "Smartphones" },
-  { href: "/category/game-currency", label: "All Games" },
+  { href: "/category/game-currency", label: "In Game Currency" },
   { href: "/category/amazon", label: "Amazon Orders" },
 ];
 
