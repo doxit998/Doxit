@@ -13,7 +13,7 @@ const categoryNames: { [key: string]: string } = {
 };
 
 export default function CategoryPage({ params }: { params: { categoryName: string } }) {
-  const { categoryName } = params;
+  const categoryName = params.categoryName;
   const deals = dealData.filter((deal) => deal.category === categoryName);
   const pageTitle = categoryNames[categoryName] || "Category";
 
