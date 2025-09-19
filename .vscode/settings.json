@@ -1,6 +1,6 @@
 {
     "github.gitAuthentication": false,
-    "git.alwaysSignOff": true,
+    "git.alwaysSignOff": false,
     "github.branchProtection": false,
-    "github.gitProtocol": "ssh"
+    "github.gitProtocol": "https"
 }
