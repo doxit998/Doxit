@@ -38,15 +38,16 @@ export default function DealCard({ deal }: DealCardProps) {
             alt={deal.title}
             fill
             className="object-cover"
+            sizes="(max-width: 768px) 50vw, (max-width: 1024px) 33vw, (max-width: 1280px) 25vw, 20vw"
             data-ai-hint={deal.imageHint}
           />
         </div>
       </CardHeader>
       <CardContent className="flex-grow p-2 md:p-4">
-        <h3 className="font-headline text-base md:text-lg font-bold leading-tight line-clamp-2">
+        <h3 className="font-headline text-base md:text-lg font-bold leading-tight line-clamp-1 md:line-clamp-2">
           {deal.title}
         </h3>
-        <p className="mt-1 text-xs md:text-sm text-muted-foreground line-clamp-2">
+        <p className="mt-1 text-xs md:text-sm text-muted-foreground line-clamp-1 md:line-clamp-2">
           {deal.description}
         </p>
       </CardContent>
