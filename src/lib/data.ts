@@ -165,6 +165,16 @@ export const deals: Deal[] = [
     imageHint: "android smartphone",
   },
   {
+    id: "phone-samsung-s24-ultra",
+    category: "smartphones",
+    title: "Samsung Galaxy S24 Ultra",
+    description: "any specification",
+    price: 3400,
+    originalPrice: 90000,
+    imageUrl: "/Samsung Galaxy S24 Ultra.jpg",
+    imageHint: "android smartphone",
+  },
+  {
     id: "phone-3",
     category: "smartphones",
     title: "Google Pixel 9 Pro",
