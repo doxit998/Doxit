@@ -95,10 +95,10 @@ export const deals: Deal[] = [
     imageHint: "oneplus phone",
   },
 
-  // PUBG UC
+  // Game Currency
   {
     id: "uc-1",
-    category: "uc",
+    category: "game-currency",
     title: "73,000 UC Pack",
     description: "PUBG Mobile Unknown Cash",
     price: 2200,
@@ -107,7 +107,7 @@ export const deals: Deal[] = [
   },
   {
     id: "uc-2",
-    category: "uc",
+    category: "game-currency",
     title: "100,000 UC Pack",
     description: "PUBG Mobile Unknown Cash",
     price: 2600,
@@ -116,7 +116,7 @@ export const deals: Deal[] = [
   },
   {
     id: "uc-3",
-    category: "uc",
+    category: "game-currency",
     title: "150,000 UC Pack",
     description: "PUBG Mobile Unknown Cash",
     price: 3500,

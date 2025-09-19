@@ -7,9 +7,8 @@ import { Smartphone, DollarSign, Gift, Box, Gamepad2, ShoppingCart } from "lucid
 const categoryNames: { [key: string]: string } = {
     "credit-cards": "Credit cards",
     "smartphones": "Smartphones",
-    "uc": "PUBG UC",
+    "game-currency": "All Games",
     "amazon": "Amazon Orders",
-    "game-currency": "Game Currency",
 };
 
 export default function CategoryPage({ params }: { params: { categoryName: string } }) {
